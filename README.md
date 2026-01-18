@@ -114,19 +114,19 @@ heart-failure-prediction-ml/
 │
 ├── README.md                           # Project documentation
 │
-├── data/                               # Dataset directory
+├── dataset/                            # Dataset directory
 │   └── heart_failure_clinical_records_dataset.csv
 │
-├── notebooks/                          # Jupyter notebooks for analysis
-│   ├── EDA_and_Modeling.ipynb         # Main analysis and modeling notebook
+├── analysis_notebook/                  # Jupyter notebooks for analysis
+│   ├── EDA_and_Modeling.ipynb          # Main analysis and modeling notebook
 │   ├── heart_failure_predictions_tableau.csv  # Predictions for Tableau
 │   └── models/                         # Notebook-specific models
 │
-├── models/                             # Trained ML models
+├── model/                              # Trained ML models
 │   └── best_model_logistic_regression.pkl
 │
-└── Tableau/                            # Tableau workbook
-    └── HFRPD.twbx                     # Heart Failure Risk Prediction Dashboard
+└── tableau_data/                       # Tableau workbook
+  └── HFRPD.twbx                      # Heart Failure Risk Prediction Dashboard
 ```
 
 ---
@@ -166,16 +166,16 @@ jupyter notebook
 ```
 
 2. **Open and run the notebook**
-   - Navigate to `notebooks/EDA_and_Modeling.ipynb`
+  - Navigate to `analysis_notebook/EDA_and_Modeling.ipynb`
    - Run all cells sequentially (Cell → Run All)
 
 3. **View results**
    - Model metrics displayed in notebook
-   - Trained model saved to `models/`
-   - Predictions exported to `heart_failure_predictions_tableau.csv`
+  - Trained model saved to `model/`
+  - Predictions exported to `analysis_notebook/heart_failure_predictions_tableau.csv`
 
 4. **Explore Tableau Dashboard**
-   - Open `Tableau/HFRPD.twbx` in Tableau Desktop
+  - Open `tableau_data/HFRPD.twbx` in Tableau Desktop
    - Interactive visualizations of predictions and clinical insights
 
 ---
